@@ -9,7 +9,7 @@ show_toc: true
 Dans cet atelier, tu vas apprendre à monter (et démonter) manuellement (ou automatiquement) les partitions d'un système.
 Tu vas également modifier le système de fichiers de ces partitions en utilisant les systèmes de fichiers ext4, et xfs ou btrfs.
 
-# 🤓 Objectifs :
+## 🤓 Objectifs :
 
 - ✅ Savoir créer des partitions sur un disque dur
 - ✅ Formater une partition avec un système de fichier
